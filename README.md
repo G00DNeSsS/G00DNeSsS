@@ -1,3 +1,5 @@
+<div align="center">
+
 # 🛠 Goodness / software developer
 
 ###
@@ -29,12 +31,6 @@
 
 ###
 
-[![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=G00DNeSsS&theme=bear&show_icons=true&hide_border=true&count_private=true&locale=ru)](https://github.com/G00DNeSsS)
-
-###
-
-[![Trophies](https://github-profile-trophy.tawny.vercel.app/?username=G00DNeSsS&theme=radical&no-frame=true&no-bg=true&margin-w=4)](https://github.com/G00DNeSsS)
-
-###
-
 [![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=G00DNeSsS&theme=bear&hide_border=true&layout=donut-vertical&langs_count=8&locale=ru)](https://github.com/G00DNeSsS)
+
+</div>
